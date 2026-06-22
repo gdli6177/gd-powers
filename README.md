@@ -2,7 +2,7 @@
 
 GD Powers is a shareable collection of skills and agent workflow patterns for Codex, Claude Code, and skill-based agent runtimes.
 
-Here, "powers" means reusable agent capabilities: the practical pieces around an agent workflow.
+Here, "powers" means reusable agent capabilities: practical building blocks that help agents do sharper work with less repeated prompting.
 
 - skills: reusable `SKILL.md` packages
 - subagents: role definitions for maker/checker/reviewer agents
@@ -11,27 +11,62 @@ Here, "powers" means reusable agent capabilities: the practical pieces around an
 - prompts: durable prompts that are not yet full skills
 - examples: small end-to-end examples showing how to combine the pieces
 
+## Quick Start
+
+Install one skill:
+
+```bash
+npx skills add gdli6177/gd-powers@loop-engineering-generator
+```
+
+Or install one of the founder growth skills:
+
+```bash
+npx skills add gdli6177/gd-powers@find-painful-customers
+npx skills add gdli6177/gd-powers@rank-cold-start-opportunities
+npx skills add gdli6177/gd-powers@write-helpful-first-outreach
+```
+
+## What To Use When
+
+| If you want to... | Use this skill |
+| --- | --- |
+| Find who has a painful problem and may pay | `find-painful-customers` |
+| Rank Reddit posts, communities, complaints, or leads worth engaging today | `rank-cold-start-opportunities` |
+| Write a helpful Reddit reply, community comment, DM, or email | `write-helpful-first-outreach` |
+| Turn a repeated task into a verifiable agent loop | `loop-engineering-generator` |
+
 ## Install With Codex
 
-This repository is shaped as a Codex plugin. After publishing it to GitHub, install it from the plugin source supported by your Codex environment.
-
-For local development, point Codex at this repository as a local plugin. The plugin manifest is:
+This repository is shaped as a Codex plugin. The plugin manifest is:
 
 ```text
 .codex-plugin/plugin.json
 ```
 
-Codex should discover skills from:
+The bundled skills live in:
 
 ```text
 skills/
 ```
 
+For local development, point Codex at this repository as a local plugin. For GitHub-backed installation, use the plugin installation flow supported by your Codex environment.
+
 ## Use With Claude Code
 
-Claude Code users can copy or symlink individual skill folders from `skills/` into their Claude skills directory, and adapt subagent templates from `subagents/templates/` into their Claude agent directory.
+Claude Code users can copy or symlink individual skill folders from:
+
+```text
+skills/
+```
 
 Each skill is self-contained and should include a `SKILL.md` file at its root.
+
+Subagent templates live in:
+
+```text
+subagents/templates/
+```
 
 ## Use With find-skills / npx skills
 
@@ -41,11 +76,7 @@ The repo keeps skills in the conventional multi-skill layout:
 skills/<skill-name>/SKILL.md
 ```
 
-After this repo is public, users should be able to install individual skills by GitHub source using the Skills CLI pattern, for example:
-
-```bash
-npx skills add gdli6177/gd-powers@loop-engineering-generator
-```
+Use `npx skills add gdli6177/gd-powers@<skill-name>` to install a specific skill.
 
 ## Included Skills
 
@@ -58,6 +89,19 @@ npx skills add gdli6177/gd-powers@loop-engineering-generator
 ### Agent Workflow Skills
 
 - `loop-engineering-generator`: Design verifiable agent loops for repeated project tasks.
+
+## Suggested Founder Workflow
+
+These skills are designed to compose:
+
+```text
+find-painful-customers
+  -> rank-cold-start-opportunities
+  -> write-helpful-first-outreach
+  -> loop-engineering-generator
+```
+
+Use the first three to find and contact real early users. Use `loop-engineering-generator` when the workflow becomes repeated enough to automate safely.
 
 ## Repository Contract
 
