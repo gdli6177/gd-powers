@@ -1,0 +1,10 @@
+{
+  "skills": [
+    {
+      "name": "loop-engineering-generator",
+      "path": "skills/loop-engineering-generator",
+      "description": "Generate loop engineering designs for repeated project tasks.",
+      "install": "npx skills add <github-owner>/agent-system-kit@loop-engineering-generator"
+    }
+  ]
+}

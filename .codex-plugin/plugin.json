@@ -1,0 +1,34 @@
+{
+  "name": "agent-system-kit",
+  "version": "0.1.0",
+  "description": "Reusable Codex and Claude Code agent capabilities: skills, subagents, MCP server notes, prompts, and loop engineering templates.",
+  "author": {
+    "name": "GT"
+  },
+  "license": "MIT",
+  "keywords": [
+    "agents",
+    "codex",
+    "claude-code",
+    "skills",
+    "mcp",
+    "subagents",
+    "loop-engineering"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Agent System Kit",
+    "shortDescription": "Reusable skills, subagents, MCP notes, and loops",
+    "longDescription": "A shareable agent capability kit for Codex and Claude Code. It packages reusable skills first, with room for subagent definitions, MCP server integration notes, prompts, and loop engineering templates.",
+    "developerName": "GT",
+    "category": "Developer Tools",
+    "capabilities": [
+      "Read",
+      "Write"
+    ],
+    "defaultPrompt": [
+      "Use loop-engineering-generator to design a verifiable agent loop"
+    ],
+    "brandColor": "#111827"
+  }
+}

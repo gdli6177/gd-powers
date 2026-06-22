@@ -1,0 +1,4 @@
+interface:
+  display_name: "Loop Engineering Generator"
+  short_description: "Design reusable agent loops for any task"
+  default_prompt: "Use $loop-engineering-generator to design a verifiable loop for this project task."
