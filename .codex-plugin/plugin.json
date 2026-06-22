@@ -30,5 +30,7 @@
       "Use loop-engineering-generator to design a verifiable agent loop"
     ],
     "brandColor": "#111827"
-  }
+  },
+  "homepage": "https://github.com/gt-Lee/gd-powers",
+  "repository": "https://github.com/gt-Lee/gd-powers"
 }
