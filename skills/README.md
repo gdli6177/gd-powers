@@ -15,4 +15,7 @@ A good skill includes:
 
 Current skills:
 
-- `loop-engineering-generator`: generate loop engineering blueprints for repeated agent work.
+- `find-painful-customers`: Identify painful customer segments, buyer signals, and where to find first users.
+- `loop-engineering-generator`: Design verifiable agent loops for repeated project tasks.
+- `rank-cold-start-opportunities`: Rank Reddit posts, communities, complaints, and candidate leads worth engaging today.
+- `write-helpful-first-outreach`: Draft helpful-first Reddit replies, community comments, DMs, or emails without sounding spammy.

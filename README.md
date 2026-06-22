@@ -51,7 +51,10 @@ Replace `<github-owner>` with the actual GitHub owner after publishing.
 
 ## Included Skills
 
-- `loop-engineering-generator`: designs verifiable agent loops for repeated project tasks.
+- `find-painful-customers`: Identify painful customer segments, buyer signals, and where to find first users.
+- `loop-engineering-generator`: Design verifiable agent loops for repeated project tasks.
+- `rank-cold-start-opportunities`: Rank Reddit posts, communities, complaints, and candidate leads worth engaging today.
+- `write-helpful-first-outreach`: Draft helpful-first Reddit replies, community comments, DMs, or emails without sounding spammy.
 
 ## Repository Contract
 
@@ -65,4 +68,4 @@ This repo should stay installable and readable. Prefer small, complete capabilit
 
 ## Status
 
-Early public scaffold. The first real capability is `loop-engineering-generator`.
+Early public scaffold. Current capabilities cover loop engineering and indie-founder customer discovery/outreach.

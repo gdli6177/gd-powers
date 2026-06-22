@@ -1,10 +1,28 @@
 {
   "skills": [
     {
+      "name": "find-painful-customers",
+      "path": "skills/find-painful-customers",
+      "description": "Identify painful customer segments, buyer signals, and where to find first users.",
+      "install": "npx skills add <github-owner>/gd-powers@find-painful-customers"
+    },
+    {
       "name": "loop-engineering-generator",
       "path": "skills/loop-engineering-generator",
-      "description": "Generate loop engineering designs for repeated project tasks.",
+      "description": "Design verifiable agent loops for repeated project tasks.",
       "install": "npx skills add <github-owner>/gd-powers@loop-engineering-generator"
+    },
+    {
+      "name": "rank-cold-start-opportunities",
+      "path": "skills/rank-cold-start-opportunities",
+      "description": "Rank Reddit posts, communities, complaints, and candidate leads worth engaging today.",
+      "install": "npx skills add <github-owner>/gd-powers@rank-cold-start-opportunities"
+    },
+    {
+      "name": "write-helpful-first-outreach",
+      "path": "skills/write-helpful-first-outreach",
+      "description": "Draft helpful-first Reddit replies, community comments, DMs, or emails without sounding spammy.",
+      "install": "npx skills add <github-owner>/gd-powers@write-helpful-first-outreach"
     }
   ]
 }
