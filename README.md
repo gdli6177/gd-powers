@@ -1,8 +1,8 @@
-# Agent System Kit
+# GD Powers
 
-Agent System Kit is a shareable collection of agent capabilities for Codex, Claude Code, and skill-based agent runtimes.
+GD Powers is a shareable collection of skills and agent workflow patterns for Codex, Claude Code, and skill-based agent runtimes.
 
-It is meant to hold the practical pieces around an agent workflow:
+Here, "powers" means reusable agent capabilities: the practical pieces around an agent workflow.
 
 - skills: reusable `SKILL.md` packages
 - subagents: role definitions for maker/checker/reviewer agents
@@ -44,7 +44,7 @@ skills/<skill-name>/SKILL.md
 After this repo is public, users should be able to install individual skills by GitHub source using the Skills CLI pattern, for example:
 
 ```bash
-npx skills add <github-owner>/agent-system-kit@loop-engineering-generator
+npx skills add <github-owner>/gd-powers@loop-engineering-generator
 ```
 
 Replace `<github-owner>` with the actual GitHub owner after publishing.

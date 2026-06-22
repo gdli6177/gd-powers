@@ -1,4 +1,4 @@
-# AGENTS.md - Agent System Kit
+# AGENTS.md - GD Powers
 
 This repository packages reusable agent capabilities for Codex, Claude Code, and skill-based runtimes.
 

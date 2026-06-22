@@ -1,7 +1,7 @@
 {
-  "name": "agent-system-kit",
+  "name": "gd-powers",
   "version": "0.1.0",
-  "description": "Reusable Codex and Claude Code agent capabilities: skills, subagents, MCP server notes, prompts, and loop engineering templates.",
+  "description": "Reusable agent powers for Codex and Claude Code: skills, loops, subagents, MCP patterns, and prompts.",
   "author": {
     "name": "GT"
   },
@@ -17,9 +17,9 @@
   ],
   "skills": "./skills/",
   "interface": {
-    "displayName": "Agent System Kit",
-    "shortDescription": "Reusable skills, subagents, MCP notes, and loops",
-    "longDescription": "A shareable agent capability kit for Codex and Claude Code. It packages reusable skills first, with room for subagent definitions, MCP server integration notes, prompts, and loop engineering templates.",
+    "displayName": "GD Powers",
+    "shortDescription": "Skills, loops, subagents, and MCP patterns",
+    "longDescription": "GD Powers packages reusable agent capabilities for Codex and Claude Code: skills, loop engineering patterns, subagent definitions, MCP server notes, prompts, and examples.",
     "developerName": "GT",
     "category": "Developer Tools",
     "capabilities": [
