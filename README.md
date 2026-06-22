@@ -44,7 +44,7 @@ skills/<skill-name>/SKILL.md
 After this repo is public, users should be able to install individual skills by GitHub source using the Skills CLI pattern, for example:
 
 ```bash
-npx skills add gt-Lee/gd-powers@loop-engineering-generator
+npx skills add gdli6177/gd-powers@loop-engineering-generator
 ```
 
 ## Included Skills
