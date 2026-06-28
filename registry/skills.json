@@ -7,6 +7,12 @@
       "install": "npx skills add gdli6177/gd-powers@find-painful-customers"
     },
     {
+      "name": "format-wechat-article",
+      "path": "skills/format-wechat-article",
+      "description": "Convert Markdown into polished HTML for the WeChat Official Account editor.",
+      "install": "npx skills add gdli6177/gd-powers@format-wechat-article"
+    },
+    {
       "name": "loop-engineering-generator",
       "path": "skills/loop-engineering-generator",
       "description": "Design verifiable agent loops for repeated project tasks.",

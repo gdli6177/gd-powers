@@ -27,10 +27,17 @@ npx skills add gdli6177/gd-powers@rank-cold-start-opportunities
 npx skills add gdli6177/gd-powers@write-helpful-first-outreach
 ```
 
+Format Markdown for the WeChat Official Account editor:
+
+```bash
+npx skills add gdli6177/gd-powers@format-wechat-article
+```
+
 ## What To Use When
 
 | If you want to... | Use this skill |
 | --- | --- |
+| Turn Markdown into polished HTML for the WeChat editor | `format-wechat-article` |
 | Find who has a painful problem and may pay | `find-painful-customers` |
 | Rank Reddit posts, communities, complaints, or leads worth engaging today | `rank-cold-start-opportunities` |
 | Write a helpful Reddit reply, community comment, DM, or email | `write-helpful-first-outreach` |
@@ -79,6 +86,10 @@ skills/<skill-name>/SKILL.md
 Use `npx skills add gdli6177/gd-powers@<skill-name>` to install a specific skill.
 
 ## Included Skills
+
+### Article Publishing Skills
+
+- `format-wechat-article`: Convert Markdown into polished standalone HTML for copying into the WeChat Official Account editor.
 
 ### Founder Growth Skills
 
