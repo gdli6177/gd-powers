@@ -70,6 +70,21 @@ print("hello")
             any("local image" in item.lower() for item in result.warnings)
         )
 
+    def test_raw_html_is_escaped_and_emits_warning(self) -> None:
+        result = MODULE.convert_markdown("<section>正文</section>", "clean")
+
+        self.assertIn("&lt;section&gt;", result.html)
+        self.assertTrue(
+            any("raw html" in item.lower() for item in result.warnings)
+        )
+
+    def test_task_list_emits_compatibility_warning(self) -> None:
+        result = MODULE.convert_markdown("- [ ] 待办事项", "clean")
+
+        self.assertTrue(
+            any("task list" in item.lower() for item in result.warnings)
+        )
+
 
 if __name__ == "__main__":
     unittest.main()
