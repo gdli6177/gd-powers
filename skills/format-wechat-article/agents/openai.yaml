@@ -1,0 +1,4 @@
+interface:
+  display_name: "Format WeChat Article"
+  short_description: "Turn Markdown into polished WeChat-ready HTML"
+  default_prompt: "Use $format-wechat-article to turn my Markdown article into polished HTML for the WeChat editor."
