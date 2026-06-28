@@ -1,85 +1,59 @@
 ---
 name: format-wechat-article
-description: [TODO: Complete and informative explanation of what the skill does and when to use it. Include WHEN to use this skill - specific scenarios, file types, or tasks that trigger it.]
+description: Convert Markdown articles into polished standalone HTML whose rendered content can be copied into the WeChat Official Account editor. Use when a user asks to format, typeset, beautify, preview, or convert a Markdown or .md article for 微信公众号, 微信公众平台, WeChat Official Account, or 微信文章排版.
 ---
 
-# Format Wechat Article
+# Format WeChat Article
 
-## Overview
+Convert Markdown into a portable HTML preview with WeChat-friendly inline styles. Keep publishing manual: generate the file, then instruct the user to copy its rendered article into the WeChat editor.
 
-[TODO: 1-2 sentences explaining what this skill enables]
+## Workflow
 
-## Structuring This Skill
+1. Resolve the source `.md` file and output path.
+2. Select a theme:
+   - Use `clean` by default.
+   - Use `warm` for personal, cultural, lifestyle, or reflective writing.
+   - Use `tech` for tutorials, product notes, and technical articles.
+   - Follow the user's explicit theme choice over these defaults.
+3. Run the bundled converter from this skill directory:
 
-[TODO: Choose the structure that best fits this skill's purpose. Common patterns:
+   ```bash
+   python3 scripts/format_wechat_article.py \
+     /path/to/article.md \
+     --output /path/to/article.wechat.html \
+     --theme clean
+   ```
 
-**1. Workflow-Based** (best for sequential processes)
-- Works well when there are clear step-by-step procedures
-- Example: DOCX skill with "Workflow Decision Tree" -> "Reading" -> "Creating" -> "Editing"
-- Structure: ## Overview -> ## Workflow Decision Tree -> ## Step 1 -> ## Step 2...
+4. Treat a non-zero exit as a failed conversion. Report the error without claiming that an output was created.
+5. Surface every `Warning:` line. Do not hide image or compatibility warnings.
+6. Return the absolute output path and these instructions:
+   - Open the HTML file in a browser.
+   - Select and copy only the rendered “文章正文” region, not the HTML source.
+   - Paste it into the WeChat Official Account editor.
+   - Check images, links, tables, code blocks, spacing, and mobile preview before publishing.
 
-**2. Task-Based** (best for tool collections)
-- Works well when the skill offers different operations/capabilities
-- Example: PDF skill with "Quick Start" -> "Merge PDFs" -> "Split PDFs" -> "Extract Text"
-- Structure: ## Overview -> ## Quick Start -> ## Task Category 1 -> ## Task Category 2...
+## Supported Markdown
 
-**3. Reference/Guidelines** (best for standards or specifications)
-- Works well for brand guidelines, coding standards, or requirements
-- Example: Brand styling with "Brand Guidelines" -> "Colors" -> "Typography" -> "Features"
-- Structure: ## Overview -> ## Guidelines -> ## Specifications -> ## Usage...
+Expect headings, paragraphs, bold and italic text, inline code, links, images, blockquotes, ordered and unordered lists, fenced code blocks, horizontal rules, and pipe tables.
 
-**4. Capabilities-Based** (best for integrated systems)
-- Works well when the skill provides multiple interrelated features
-- Example: Product Management with "Core Capabilities" -> numbered capability list
-- Structure: ## Overview -> ## Core Capabilities -> ### 1. Feature -> ### 2. Feature...
+Escape raw HTML instead of executing it. Render task-list markers as ordinary list text. Preserve unsupported content as readable text whenever possible and report the converter's warnings.
 
-Patterns can be mixed and matched as needed. Most skills combine patterns (e.g., start with task-based, add workflow for complex operations).
+## Compatibility Checks
 
-Delete this entire "Structuring This Skill" section when done - it's just guidance.]
+Read [references/wechat-formatting.md](references/wechat-formatting.md) when:
 
-## [TODO: Replace with the first main section based on chosen structure]
+- an image disappears or cannot be pasted;
+- styling changes after pasting;
+- the user asks whether WeChat accepts HTML;
+- the article uses unusual Markdown or complex layouts;
+- the user wants automatic draft upload or publishing.
 
-[TODO: Add content here. See examples in existing skills:
-- Code samples for technical skills
-- Decision trees for complex workflows
-- Concrete examples with realistic user requests
-- References to scripts/templates/references as needed]
+Do not promise pixel-perfect preservation. WeChat may sanitize pasted markup. Do not add scripts, external stylesheets, web fonts, forms, or event-handler attributes to the generated article.
 
-## Resources (optional)
+## CLI
 
-Create only the resource directories this skill actually needs. Delete this section if no resources are required.
+```text
+format_wechat_article.py INPUT --output OUTPUT [--theme clean|warm|tech]
+```
 
-### scripts/
-Executable code (Python/Bash/etc.) that can be run directly to perform specific operations.
-
-**Examples from other skills:**
-- PDF skill: `fill_fillable_fields.py`, `extract_form_field_info.py` - utilities for PDF manipulation
-- DOCX skill: `document.py`, `utilities.py` - Python modules for document processing
-
-**Appropriate for:** Python scripts, shell scripts, or any executable code that performs automation, data processing, or specific operations.
-
-**Note:** Scripts may be executed without loading into context, but can still be read by Codex for patching or environment adjustments.
-
-### references/
-Documentation and reference material intended to be loaded into context to inform Codex's process and thinking.
-
-**Examples from other skills:**
-- Product management: `communication.md`, `context_building.md` - detailed workflow guides
-- BigQuery: API reference documentation and query examples
-- Finance: Schema documentation, company policies
-
-**Appropriate for:** In-depth documentation, API references, database schemas, comprehensive guides, or any detailed information that Codex should reference while working.
-
-### assets/
-Files not intended to be loaded into context, but rather used within the output Codex produces.
-
-**Examples from other skills:**
-- Brand styling: PowerPoint template files (.pptx), logo files
-- Frontend builder: HTML/React boilerplate project directories
-- Typography: Font files (.ttf, .woff2)
-
-**Appropriate for:** Templates, boilerplate code, document templates, images, icons, fonts, or any files meant to be copied or used in the final output.
-
----
-
-**Not every skill requires all three types of resources.**
+Require Python 3 only; do not install packages for this skill.
