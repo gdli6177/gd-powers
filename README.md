@@ -22,6 +22,7 @@ npx skills add gdli6177/gd-powers@loop-engineering-generator
 Or install one of the founder growth skills:
 
 ```bash
+npx skills add gdli6177/gd-powers@spot-social-demand
 npx skills add gdli6177/gd-powers@find-painful-customers
 npx skills add gdli6177/gd-powers@rank-cold-start-opportunities
 npx skills add gdli6177/gd-powers@write-helpful-first-outreach
@@ -38,10 +39,12 @@ npx skills add gdli6177/gd-powers@format-wechat-article
 | If you want to... | Use this skill |
 | --- | --- |
 | Turn Markdown into polished HTML for the WeChat editor | `format-wechat-article` |
+| Inspect an X or Reddit post for evidence of a latent user need | `spot-social-demand` |
 | Find who has a painful problem and may pay | `find-painful-customers` |
 | Rank Reddit posts, communities, complaints, or leads worth engaging today | `rank-cold-start-opportunities` |
 | Write a helpful Reddit reply, community comment, DM, or email | `write-helpful-first-outreach` |
 | Turn a repeated task into a verifiable agent loop | `loop-engineering-generator` |
+| Embed an in-product AI Agent module into an existing Web project | `add-agent-module` |
 
 ## Install With Codex
 
@@ -93,6 +96,7 @@ Use `npx skills add gdli6177/gd-powers@<skill-name>` to install a specific skill
 
 ### Founder Growth Skills
 
+- `spot-social-demand`: Inspect a user-supplied X or Reddit post and reconstruct the task, obstacle, cost, workaround, and possible unmet need.
 - `find-painful-customers`: Identify painful customer segments, buyer signals, and where to find first users.
 - `rank-cold-start-opportunities`: Rank Reddit posts, communities, complaints, and candidate leads worth engaging today.
 - `write-helpful-first-outreach`: Draft helpful-first Reddit replies, community comments, DMs, or emails without sounding spammy.
@@ -100,19 +104,23 @@ Use `npx skills add gdli6177/gd-powers@<skill-name>` to install a specific skill
 ### Agent Workflow Skills
 
 - `loop-engineering-generator`: Design verifiable agent loops for repeated project tasks.
+- `add-agent-module`: Embed an in-product AI Agent module into an existing Web project—front-end executes business APIs with login state, back-end only proxies the LLM; spec-first, review-gated workflow.
 
 ## Suggested Founder Workflow
 
 These skills are designed to compose:
 
 ```text
-find-painful-customers
+spot-social-demand
+  -> find-painful-customers
   -> rank-cold-start-opportunities
   -> write-helpful-first-outreach
   -> loop-engineering-generator
 ```
 
-Use the first three to find and contact real early users. Use `loop-engineering-generator` when the workflow becomes repeated enough to automate safely.
+Use the first four to recognize demand, find painful customers, and contact real
+early users. Use `loop-engineering-generator` when the workflow becomes repeated
+enough to automate safely.
 
 ## Repository Contract
 
