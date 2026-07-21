@@ -1,6 +1,6 @@
 # GD Powers
 
-GD Powers 是面向独立开发者的 agent 技能合集，支持 Codex、Claude Code 和其他基于 skill 的 agent 运行时。
+GD Powers 是 ligd（李宫殿）的个人 agent 技能合集，支持 Codex、Claude Code 和其他基于 skill 的 agent 运行时。
 
 "powers" 指的是可复用的 agent 能力：帮助 agent 更精准地完成工作、减少重复 prompting 的实用构建块。
 
@@ -131,4 +131,4 @@ spot-social-demand
 
 ## 状态
 
-v0.1.0 - 首次公开发布。五个技能，覆盖独立开发者的获客、内容发布和 agent 工作流场景。
+v0.1.0 - 首次公开发布。由 ligd 维护的五个技能，覆盖获客、内容发布和 agent 工作流场景。

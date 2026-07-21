@@ -2,7 +2,7 @@
 
 > [English](README.md) | [中文](README.zh-CN.md)
 
-GD Powers is a shareable collection of skills for indie developers, built for Codex, Claude Code, and skill-based agent runtimes.
+GD Powers is ligd (李宫殿)'s personal collection of agent skills for Codex, Claude Code, and skill-based agent runtimes.
 
 Here, "powers" means reusable agent capabilities: practical building blocks that help agents do sharper work with less repeated prompting.
 
@@ -134,4 +134,4 @@ This repo should stay installable and readable. Prefer small, complete capabilit
 
 ## Status
 
-v0.1.0 - First public release. Five skills covering founder growth, content publishing, and agent workflow patterns for indie developers.
+v0.1.0 - First public release. Five skills by ligd, covering founder growth, content publishing, and agent workflow patterns.

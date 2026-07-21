@@ -1,9 +1,9 @@
 {
   "name": "gd-powers",
   "version": "0.1.0",
-  "description": "Reusable agent powers for Codex and Claude Code: skills, loops, subagents, MCP patterns, and prompts.",
+  "description": "ligd's personal agent powers for Codex and Claude Code: skills, loops, subagents, MCP patterns, and prompts.",
   "author": {
-    "name": "GT"
+    "name": "ligd"
   },
   "license": "MIT",
   "keywords": [
@@ -19,8 +19,8 @@
   "interface": {
     "displayName": "GD Powers",
     "shortDescription": "Skills, loops, subagents, and MCP patterns",
-    "longDescription": "GD Powers packages reusable agent capabilities for Codex and Claude Code: skills, loop engineering patterns, subagent definitions, MCP server notes, prompts, and examples.",
-    "developerName": "GT",
+    "longDescription": "ligd's personal agent capabilities for Codex and Claude Code: skills, loop engineering patterns, subagent definitions, MCP server notes, prompts, and examples.",
+    "developerName": "ligd",
     "category": "Developer Tools",
     "capabilities": [
       "Read",
