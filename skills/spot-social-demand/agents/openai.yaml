@@ -1,0 +1,4 @@
+interface:
+  display_name: "Spot Social Demand"
+  short_description: "Reveal potential demand hidden in social posts"
+  default_prompt: "Use $spot-social-demand to inspect this X or Reddit post for evidence of a real user need."

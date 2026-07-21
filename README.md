@@ -1,6 +1,6 @@
 # GD Powers
 
-GD Powers is a shareable collection of skills and agent workflow patterns for Codex, Claude Code, and skill-based agent runtimes.
+GD Powers is a shareable collection of skills for indie developers, built for Codex, Claude Code, and skill-based agent runtimes.
 
 Here, "powers" means reusable agent capabilities: practical building blocks that help agents do sharper work with less repeated prompting.
 
@@ -23,8 +23,6 @@ Or install one of the founder growth skills:
 
 ```bash
 npx skills add gdli6177/gd-powers@spot-social-demand
-npx skills add gdli6177/gd-powers@find-painful-customers
-npx skills add gdli6177/gd-powers@rank-cold-start-opportunities
 npx skills add gdli6177/gd-powers@write-helpful-first-outreach
 ```
 
@@ -34,14 +32,18 @@ Format Markdown for the WeChat Official Account editor:
 npx skills add gdli6177/gd-powers@format-wechat-article
 ```
 
+Embed an AI Agent module into an existing Web project:
+
+```bash
+npx skills add gdli6177/gd-powers@add-agent-module
+```
+
 ## What To Use When
 
 | If you want to... | Use this skill |
 | --- | --- |
 | Turn Markdown into polished HTML for the WeChat editor | `format-wechat-article` |
 | Inspect an X or Reddit post for evidence of a latent user need | `spot-social-demand` |
-| Find who has a painful problem and may pay | `find-painful-customers` |
-| Rank Reddit posts, communities, complaints, or leads worth engaging today | `rank-cold-start-opportunities` |
 | Write a helpful Reddit reply, community comment, DM, or email | `write-helpful-first-outreach` |
 | Turn a repeated task into a verifiable agent loop | `loop-engineering-generator` |
 | Embed an in-product AI Agent module into an existing Web project | `add-agent-module` |
@@ -90,21 +92,19 @@ Use `npx skills add gdli6177/gd-powers@<skill-name>` to install a specific skill
 
 ## Included Skills
 
-### Article Publishing Skills
+### Article Publishing
 
 - `format-wechat-article`: Convert Markdown into polished standalone HTML for copying into the WeChat Official Account editor.
 
-### Founder Growth Skills
+### Founder Growth
 
 - `spot-social-demand`: Inspect a user-supplied X or Reddit post and reconstruct the task, obstacle, cost, workaround, and possible unmet need.
-- `find-painful-customers`: Identify painful customer segments, buyer signals, and where to find first users.
-- `rank-cold-start-opportunities`: Rank Reddit posts, communities, complaints, and candidate leads worth engaging today.
 - `write-helpful-first-outreach`: Draft helpful-first Reddit replies, community comments, DMs, or emails without sounding spammy.
 
-### Agent Workflow Skills
+### Agent Workflow
 
 - `loop-engineering-generator`: Design verifiable agent loops for repeated project tasks.
-- `add-agent-module`: Embed an in-product AI Agent module into an existing Web project—front-end executes business APIs with login state, back-end only proxies the LLM; spec-first, review-gated workflow.
+- `add-agent-module`: Embed an in-product AI Agent module into an existing Web project-front-end executes business APIs with login state, back-end only proxies the LLM; spec-first, review-gated workflow.
 
 ## Suggested Founder Workflow
 
@@ -112,14 +112,12 @@ These skills are designed to compose:
 
 ```text
 spot-social-demand
-  -> find-painful-customers
-  -> rank-cold-start-opportunities
   -> write-helpful-first-outreach
   -> loop-engineering-generator
 ```
 
-Use the first four to recognize demand, find painful customers, and contact real
-early users. Use `loop-engineering-generator` when the workflow becomes repeated
+Use the first two to recognize demand and contact real early users.
+Use `loop-engineering-generator` when the workflow becomes repeated
 enough to automate safely.
 
 ## Repository Contract
@@ -134,4 +132,4 @@ This repo should stay installable and readable. Prefer small, complete capabilit
 
 ## Status
 
-Early public scaffold. Current capabilities cover loop engineering and indie-founder customer discovery/outreach.
+v0.1.0 - First public release. Five skills covering founder growth, content publishing, and agent workflow patterns for indie developers.
