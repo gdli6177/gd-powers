@@ -1,5 +1,7 @@
 # GD Powers
 
+> [English](README.md) | [中文](README.zh-CN.md)
+
 GD Powers is a shareable collection of skills for indie developers, built for Codex, Claude Code, and skill-based agent runtimes.
 
 Here, "powers" means reusable agent capabilities: practical building blocks that help agents do sharper work with less repeated prompting.
