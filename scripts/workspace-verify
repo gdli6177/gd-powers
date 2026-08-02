@@ -1,0 +1,15 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+repo_root="$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")/.." && pwd)"
+mode="${1:-fast}"
+
+case "$mode" in
+  fast|full)
+    "$repo_root/scripts/validate.sh"
+    ;;
+  *)
+    echo "Usage: scripts/workspace-verify [fast|full]" >&2
+    exit 2
+    ;;
+esac

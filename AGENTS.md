@@ -34,3 +34,15 @@ Make practical agent workflow pieces portable:
 ## Naming
 
 Use lowercase hyphen-case for skill, subagent, MCP, and loop names.
+
+## Knowledge Impact Check
+
+Before completing a task, silently classify its durable knowledge impact as `none` or `candidate`. Use `candidate` only for an evidence-backed capability design, validation lesson, compatibility decision, or reusable workflow insight that would otherwise require future reinvestigation. Put candidates in `docs/knowledge-outbox/`; routine skill edits are `none`.
+
+<!-- gdw:managed:start -->
+## Workspace Integration
+
+- Workspace protocol: `../../AGENTS.md`
+- Verification entry: `./scripts/workspace-verify`
+- Knowledge route: `KNOWLEDGE.md`
+<!-- gdw:managed:end -->
